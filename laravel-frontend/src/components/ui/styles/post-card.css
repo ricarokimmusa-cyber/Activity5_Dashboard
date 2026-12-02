@@ -1,0 +1,31 @@
+.post-item {
+  padding: 12px 7px 16px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.post-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.post-username {
+  color: #343941;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.post-timestamp {
+  color: #9198a1;
+  font-size: 11px;
+  text-align: right;
+}
+
+.post-message {
+  margin: 12px 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.5;
+}

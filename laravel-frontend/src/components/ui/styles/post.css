@@ -1,0 +1,56 @@
+.post-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 28px auto;
+  padding: 0 32px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #20252d;
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.post-textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 80px;
+  border: 1px solid #dfe2e6;
+  border-radius: 5px;
+  padding: 12px;
+  resize: vertical;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  outline: none;
+}
+
+.post-textarea::placeholder { color: #a5aab0; }
+.post-textarea:focus { border-color: #9ca3af; }
+.post-textarea:disabled { background: #f7f7f7; }
+
+.post-error {
+  color: #b91c1c;
+  margin: 0;
+  font-size: 12px;
+}
+
+.post-submit-btn {
+  padding: 7px 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #6b7280;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.post-submit-btn:hover:not(:disabled) { background: #4b5563; }
+.post-submit-btn:disabled { opacity: .7; cursor: not-allowed; }
+.post-feed-list { margin-top: 12px; }
+.post-empty-state { color: #7b8189; font-size: 13px; }
